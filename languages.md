@@ -66,6 +66,7 @@
 
 ## C 
 
+- [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native) - 
 - [markaurel13/tekken3-nx](https://github.com/markaurel13/tekken3-nx) - Tekken 3 for Nintendo Switch
 - [16BitWonder/NX-Update-Checker](https://github.com/16BitWonder/NX-Update-Checker) - A small console application that checks a Switch's installed contents against a provided versionlist for newer updates.
 - [JustVugg/colibri](https://github.com/JustVugg/colibri) - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
@@ -654,6 +655,7 @@
 
 ## TypeScript 
 
+- [plannotator/artifact-server](https://github.com/plannotator/artifact-server) - Open source alternative to Claude artifacts.
 - [libredb/libredb-studio](https://github.com/libredb/libredb-studio) - One browser tab for PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, SQLite, Couchbase, ClickHouse, Druid, DuckDB, Turso and more. An open-source SQL IDE with SSO, audit trail and AI-assisted qu
 - [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) - BookOrbit: Your Reading Space
 - [withastro/astro](https://github.com/withastro/astro) - The web framework for content-driven websites.

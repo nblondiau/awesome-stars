@@ -1241,6 +1241,7 @@
 
 ## others 
 
+- [minimaxir/hacker-news-undocumented](https://github.com/minimaxir/hacker-news-undocumented) - Some of the hidden norms about Hacker News not otherwise covered in the Guidelines and the FAQ.
 - [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native) - 
 - [bigmak94/AstroQuest](https://github.com/bigmak94/AstroQuest) - ASTRO BOT Rescue Mission (PS4, PlayStation VR) in virtual reality on Meta Quest 3: on the headset alone, or from a Windows PC through Virtual Desktop or SteamVR. A PS4 emulator (shadPS4) with the Play
 - [rubenbe/opensoho](https://github.com/rubenbe/opensoho) - OpenSOHO is an OpenWISP alternative built to manage a small number OpenWRT based network devices.

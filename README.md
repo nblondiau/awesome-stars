@@ -284,7 +284,7 @@
 
 ## algorithms 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 
 ## analytics 
 
@@ -327,7 +327,7 @@
 
 ## artificial-intelligence 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 - [usestrix/strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem
 
@@ -501,12 +501,12 @@
 
 ## computer-science 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 - [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) - Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 
 ## computer-vision 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 - [VisionDepth/VisionDepth3D](https://github.com/VisionDepth/VisionDepth3D) - Generates 3D from 2D videos in multiple output formats using AI-powered depth mapping.
 
 ## cpp 
@@ -553,7 +553,7 @@
 
 ## deep-learning 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 
 ## deployment 
 
@@ -1052,7 +1052,7 @@
 
 ## machine-learning 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 - [streamlit/streamlit](https://github.com/streamlit/streamlit) - Streamlit — The agent-native framework for data apps and dashboards.
 - [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) - SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User-Interface, with an emphasis on making powertools easily accessible, high performance, and extensibility.
 
@@ -1176,7 +1176,7 @@
 
 ## nlp 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 
 ## no-code 
 
@@ -1528,7 +1528,7 @@
 
 ## python 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 - [nikvdp/searxng-ai-kit](https://github.com/nikvdp/searxng-ai-kit) - Standalone SearXNG CLI for coding agents
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [browserbase/stagehand](https://github.com/browserbase/stagehand) - The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.
@@ -1590,7 +1590,7 @@
 
 ## reinforcement-learning 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 
 ## reverse-engineering 
 
@@ -1736,7 +1736,7 @@
 
 ## statistics 
 
-- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.
+- [HenryNdubuaku/intelligent-systems-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) - Textbook for Members of Technical staff in AI research.
 - [boyter/scc](https://github.com/boyter/scc) - Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and COCOMO estimates written in pure Go
 
 ## support 

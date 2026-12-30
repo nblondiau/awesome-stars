@@ -43,6 +43,7 @@
 - [Rust](#rust)
 - [SCSS](#scss)
 - [Shell](#shell)
+- [SuperCollider](#supercollider)
 - [Svelte](#svelte)
 - [Swift](#swift)
 - [TypeScript](#typescript)
@@ -566,7 +567,7 @@
 - [elripalda/RecompLauncher](https://github.com/elripalda/RecompLauncher) - PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.
 - [aaif-goose/goose](https://github.com/aaif-goose/goose) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
 - [d1-m4ss/topologifi](https://github.com/d1-m4ss/topologifi) - A live network map for OpenWrt: a LuCI page with every device and its internet traffic
-- [warp-tech/warpgate](https://github.com/warp-tech/warpgate) - Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software
+- [warp-tech/warpgate](https://github.com/warp-tech/warpgate) - Fully transparent SSH/Kubernetes/RDP+ bastion/PAM that doesn't need a client
 - [joakimeriksson/fm1-emu](https://github.com/joakimeriksson/fm1-emu) - Emulator for the M-VAVE FM-1 pocket synth: runs its firmwares unchanged in the browser and natively
 - [CircuitLord/CircuitLordVRModInstaller](https://github.com/CircuitLord/CircuitLordVRModInstaller) - One-click installer for Big Walk VR and Titanfall 2 VR
 - [home-operations/kopiur](https://github.com/home-operations/kopiur) - A Kopia-native Kubernetes backup operator written in Rust
@@ -648,6 +649,10 @@
 - [jpetazzo/container.training](https://github.com/jpetazzo/container.training) - Slides and code samples for training, tutorials, and workshops about Docker, containers, and Kubernetes.
 - [eduardofilo/RG350_adam_image](https://github.com/eduardofilo/RG350_adam_image) - 
 - [hiulit/RetroPie-Convert-Videos](https://github.com/hiulit/RetroPie-Convert-Videos) - A tool for RetroPie to convert videos.
+
+## SuperCollider 
+
+- [jeremyruppel/claude-collider](https://github.com/jeremyruppel/claude-collider) - MCP server and live coding suite for SuperCollider :robot: :musical_note:
 
 ## Svelte 
 

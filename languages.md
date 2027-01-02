@@ -67,6 +67,7 @@
 
 ## C 
 
+- [davidptrssvea/OutRun-2-SP-SDX-Recomp](https://github.com/davidptrssvea/OutRun-2-SP-SDX-Recomp) - Unofficial OutRun 2 SP SDX recompilation for Windows. Two players on one PC with 4K split-screen, Versus Cup, ghost racing, Custom Radio and Photo Mode. Requires your own SDX 1.003 arcade files.
 - [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native) - 
 - [markaurel13/tekken3-nx](https://github.com/markaurel13/tekken3-nx) - Tekken 3 for Nintendo Switch
 - [16BitWonder/NX-Update-Checker](https://github.com/16BitWonder/NX-Update-Checker) - A small console application that checks a Switch's installed contents against a provided versionlist for newer updates.
@@ -192,7 +193,7 @@
 - [bitnami/sealed-secrets](https://github.com/bitnami/sealed-secrets) - A Kubernetes controller and tool for one-way encrypted Secrets
 - [stageproof/stageproof](https://github.com/stageproof/stageproof) - Check a Helm chart upgrade before you merge it
 - [simonw/showboat](https://github.com/simonw/showboat) - Create executable documents that demonstrate an agent's work
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
 - [gabe565/CastSponsorSkip](https://github.com/gabe565/CastSponsorSkip) - Skip YouTube sponsorships (and sometimes ads) on all local Google Cast devices.
 - [k8up-io/k8up](https://github.com/k8up-io/k8up) - Kubernetes and OpenShift Backup Operator
 - [runatlantis/atlantis](https://github.com/runatlantis/atlantis) - Terraform Pull Request Automation
